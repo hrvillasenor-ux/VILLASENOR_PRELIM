@@ -1,0 +1,17 @@
+---
+  - hosts: dbserver
+    become: true
+    tasks:
+
+    - name: Installing Apache2
+      apt:
+          name: apache2
+    - name: Installing Python3 and Pip3
+      apt:
+          name: python3-pip
+    - name: Installing Java
+      apt:
+          name: default-jre
+    - name: Installing MariaDb
+      apt: 
+          name: mariadb-server
